@@ -254,7 +254,7 @@ Example of an extra difficulty that only admins can start:
 ```
 
 Add it inside the `[ ]` of `Difficulties`, with a comma after the entry before it, and start it with
-`/oxum start boss`.
+`/oxum start Nightmare`.
 
 ## Common changes
 
